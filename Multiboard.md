@@ -1,5 +1,11 @@
 # Assembly
 
+Assembly is pretty straight forward. 
+* When placing the LED make sure to face ground towards the resistor to its left.
+* Take extra care aligning the ESP32, dont want any shorts.
+* Don't put too much solder on the pins of the sdcard holder, otherwise you might have issues inserting the sdcard later.
+* orientation on all other components doesnt matter
+
 ## Components
 
 - C1: 0.1 uF
@@ -20,8 +26,30 @@
 
 #### All resistors and capacitors are SMD 1206 sized
 
-## Placement
+<br />
+
 
 # Programming
+
+Programming can be done through a standard serial TTL to USB programmer or through the flipper's uart-to-usb app, but I haven't always had the best results when using the flipper for some unknown reason. So I recommend using a USB programmer. Make sure to program it using 3.3V!
+
+You can connect the programmer to the pins of the multiboard like this:
+
+| programmer  | multiboard  |
+| ---  | ---  |
+| GND  | GND  |
+| VCC  | VCC  |
+| TX  | pin 13  |
+| RX  | pin 14  |
+
+S1 on the board is the BOOT button
+S2 on the board is the EN button
+
+### Putting the ESP32 into programing mode:
+make sure the ESP is getting power using the DIP switch 
+
+1. Hold down the BOOT button 
+2. Press the EN button once
+3. Wait a second or two and release the BOOT button
 
 ## Flashing marauder
