@@ -53,3 +53,18 @@ make sure the ESP is getting power using the DIP switch
 3. Wait a second or two and release the BOOT button
 
 ## Flashing marauder
+
+### Method 1 (OTA):
+
+1. Download the Arduino IDE [here](https://www.arduino.cc/en/software)
+2. Go to `file > preferences` and in the `Additional Boards Manager URLs` paste this link: 
+   - https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+3. Go to `Tools > Board > Boards manager`, search for "esp" and install the esp32 library by Espressif Systems.
+4. Go to `Tools > Board > ESP32 Arduino` and select `ESP32S2 Dev Module`
+5. and set these settings 
+   - ``` Upload Speed:"115200"
+port:(port of your board)
+
+2. Copy [this](https://raw.githubusercontent.com/justcallmekoko/ESP32Marauder/master/MarauderOTA/MarauderOTA.ino) code into the window.
+
+### Method 2 (Flasher):
