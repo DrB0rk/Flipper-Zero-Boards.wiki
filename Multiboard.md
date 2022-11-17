@@ -60,11 +60,23 @@ make sure the ESP is getting power using the DIP switch
 2. Go to `file > preferences` and in the `Additional Boards Manager URLs` paste this link: 
    - https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 3. Go to `Tools > Board > Boards manager`, search for "esp" and install the esp32 library by Espressif Systems.
-4. Go to `Tools > Board > ESP32 Arduino` and select `ESP32S2 Dev Module`
-5. and set these settings 
-   - ``` Upload Speed:"115200"
-port:(port of your board)
+4. Go to `Tools > Board > ESP32 Arduino` and select `ESP32S2 Dev Module` and fill in these settings:
+   ``` 
+   Upload Speed:"115200"
+   Port:"port of your board"
+   ```
+   leave the rest unchanged
 
-2. Copy [this](https://raw.githubusercontent.com/justcallmekoko/ESP32Marauder/master/MarauderOTA/MarauderOTA.ino) code into the window.
+5. Copy [this](https://raw.githubusercontent.com/justcallmekoko/ESP32Marauder/master/MarauderOTA/MarauderOTA.ino) code into the window.
+6. Compile and upload your code
+7. Reset the board and wait for the AP to boot up
+8. Connect to a Wi-Fi network called `MarauderOTA` with the password `justcallmekoko`
+9. Navigate to http://192.168.4.1/
+10. Login using these credentials:
+    - Username: `admin`
+    - Password: `admin`
+11. One the page loads refresh the page once
+12. Upload the [latest release](https://github.com/justcallmekoko/ESP32Marauder/releases/latest) ending in `flipper.bin` and click `update` and wait for it to finish
+13. Reboot the board one more time, and its ready for use
 
 ### Method 2 (Flasher):
