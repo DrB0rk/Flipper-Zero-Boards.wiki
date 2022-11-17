@@ -74,6 +74,8 @@ make sure the ESP is getting power using the DIP switch
    ``` 
    Upload Speed:"115200"
    Port:"port of your board"
+   Partition Scheme: "Minimal SPIFFS (Large APPS with OTA)"
+   Flash Size: "4MB"
    ```
    leave the rest unchanged
 
