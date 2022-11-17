@@ -1,3 +1,12 @@
+# Usage
+Buttons:
+* S1: BOOT button
+* S2: EN button
+
+DIP switch:
+* top switch is for turning ESP module on/off.
+* Bottom switch is for turning NRF module on/off.
+
 # Assembly
 
 Assembly is pretty straight forward. 
@@ -5,7 +14,7 @@ Assembly is pretty straight forward.
 * Take extra care aligning the ESP32, dont want any shorts.
 * Don't put too much solder on the pins of the sdcard holder, otherwise you might have issues inserting the sdcard later.
 * orientation on all other components doesnt matter
-
+<br />
 ## Components
 
 - C1: 0.1 uF
@@ -42,8 +51,7 @@ You can connect the programmer to the pins of the multiboard like this:
 | TX  | pin 13  |
 | RX  | pin 14  |
 
-S1 on the board is the BOOT button
-S2 on the board is the EN button
+
 
 ### Putting the ESP32 into programing mode:
 make sure the ESP is getting power using the DIP switch 
@@ -51,6 +59,8 @@ make sure the ESP is getting power using the DIP switch
 1. Hold down the BOOT button 
 2. Press the EN button once
 3. Wait a second or two and release the BOOT button
+
+<br />
 
 ## Flashing marauder
 
@@ -76,7 +86,7 @@ make sure the ESP is getting power using the DIP switch
     - Username: `admin`
     - Password: `admin`
 11. One the page loads refresh the page once
-12. Upload the [latest release](https://github.com/justcallmekoko/ESP32Marauder/releases/latest) ending in `flipper.bin` and click `update` and wait for it to finish
+12. Upload the [latest release](https://github.com/justcallmekoko/ESP32Marauder/releases/latest) ending in `flipper.bin`, click `update` and wait for it to finish
 13. Reboot the board one more time, and its ready for use
 
 ### Method 2 (Flasher):
